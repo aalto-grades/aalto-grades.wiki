@@ -1,1 +1,1 @@
-# Aalto Grades wiki
+# Aalto Grades Wiki
