@@ -2,7 +2,7 @@
 
 ```
 src
-  configs      - Environment variables, constants, and other configuration variables.
+  configs       - Environment variables, constants, and other configuration variables.
   controllers  - Logic for routes.
     utils      - Utility functions used by multiple controllers.
   database     - Sequelize and database definitions.
