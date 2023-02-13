@@ -24,6 +24,8 @@ $ npm run lint:fix
 
 ## Server
 
+80 characters is a soft limit for line length, 100 is a hard limit. Try to keep lines below 80 characters, never go above 100 (enforced by ESLint).
+
 Define all named functions using the `function` keyword, define all anonymous functions as arrow functions.
 
 ### Naming
