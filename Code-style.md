@@ -28,7 +28,7 @@ Use `PascalCase` for views and other React components, for example CourseView.
 
 Use `camelCase` for functions and variables, for example `currentInstance` and `getInstances`.
 
-Export only one React component per file and name the files that export React components with the same name as the component. For example, `CourseView.js` has the line `export default CourseView;` at the end.
+Export only one React component per file and name the files that export React components with the same name as the component. For example, `CourseView.js` has the line `export default CourseView;` at the end. Most of the time only one React component is created per file but additional smaller React components can be created per file that are used by the final React component that is exported by that file.
 
 For naming directories, use hyphens to separate the words. For example, course-view and mock-data.
 
@@ -74,6 +74,22 @@ Examples for no spaces:
 };*/
 ```
 `//<TextFieldBox fieldData={teachersData} setFunction={setTeacher}/>`
+
+### Other notes
+
+Use spaces inside curly brackets except when properties for components are provided.
+
+For example, here spaces are used when commenting JavaScript inside a component, and calling a JavaScript function on click. However, spaces aren't used when a function is defined for `onClick` since this is a property of the component `Button`.
+``` 
+{ /* admins and teachers are shown the button for creating a new course */
+  auth.role == 'SYSADMIN' &&
+  <Button size='large' variant='contained' onClick={() => { navigate('/create-course'); }}>
+    Create New Course
+  </Button>
+}
+```
+
+Divide lines into multiple ones if a line is too long. A linter for this hasn't been applied because it made the lines too short.
 
 ## Server
 
