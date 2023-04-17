@@ -58,6 +58,7 @@ import from '/mock-data';
 Use a space before starting descriptive comments, and inside JavaScript curly bracket comments.
 
 Examples for spaces: 
+
 `{ /* Add nested routes when needed */ }`
 
 `// TODO: update actual instance/save basic information`
