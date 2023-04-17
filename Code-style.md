@@ -59,6 +59,7 @@ Use a space before starting descriptive comments, and inside JavaScript curly br
 
 Examples for spaces: 
 `{ /* Add nested routes when needed */ }`
+
 `// TODO: update actual instance/save basic information`
 
 If code is commented out, spaces aren’t needed.
