@@ -50,7 +50,6 @@ import from '/services';
 import from '/context';
 import from '/hooks';
 import from '/mock-data';
-
 ```
 
 ### Commenting
