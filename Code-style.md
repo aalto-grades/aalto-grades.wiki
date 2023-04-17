@@ -22,6 +22,57 @@ $ npm run lint:fix
 
 ## Client
 
+### Naming
+
+Use `PascalCase` for views and other React components, for example CourseView.
+
+Use `camelCase` for functions and variables, for example `currentInstance` and `getInstances`.
+
+Export only one React component per file and name the files that export React components with the same name as the component. For example, `CourseView.js` has the line `export default CourseView;` at the end.
+
+For naming directories, use hyphens to separate the words. For example, course-view and mock-data.
+
+Name the directories under components according to the view that uses the components under this directory. For example, `CourseView.js` uses components under the directory `components/course-view`. However, following this guideline isn't that important when components are used by different views. Then the directory should be named as something that fits the components it contains. For example, a directory called typography exports a component `LightLabelBoldValue` that is used by multiple views.
+
+### Import order
+
+```
+import from 'react';
+import from 'react-dom';
+import from 'react-router-dom';
+import from 'prop-types';
+import '@testing-library/jest-dom/extend-expect';
+import from '@testing-library';
+import from '@mui/material';
+import from 'styled-components';
+import from '/components';
+import from '/services';
+import from '/context';
+import from '/hooks';
+import from '/mock-data';
+
+```
+
+### Commenting
+
+Use a space before starting descriptive comments, and inside JavaScript curly bracket comments.
+
+Examples for spaces: 
+`{ /* Add nested routes when needed */ }`
+`// TODO: update actual instance/save basic information`
+
+If code is commented out, spaces aren’t needed.
+
+Examples for no spaces:
+```
+/*const teachersData = {
+  fieldId: 'teachers',
+  fieldLabel: 'Responsibe Teachers',
+  fieldHelperText: 'Give the emails of the responsible teachers of the new course.'
+};*/
+```
+`//<TextFieldBox fieldData={teachersData} setFunction={setTeacher}/>`
+
 ## Server
 
 80 characters is a soft limit for line length, 100 is a hard limit. Try to keep lines below 80 characters, never go above 100 (enforced by ESLint).
