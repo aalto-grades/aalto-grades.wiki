@@ -1,6 +1,9 @@
 # Client
 
 ```
+public:
+  index.html   - The main html document, works as a basis for the app.
+  Pictures & their license files
 src
   components   - Views and React components that are used by different views.  
                  Most of the components are under a folder that corresponds to the view that uses these components.  
@@ -8,11 +11,13 @@ src
   context      - Local context to keep things in storage over multiple views.
   hooks        - Custom hooks.
   mock-data    - Mock data that is temporarily used/has been used to mock the data coming from the server. 
+                 Some unit tests also use this data.
   services     - Services used by different views. For example, sorting and text formatting services,  
                  and services to get, post, put and delete data.
   tests        - Unit tests for different views. Each view has its own test file with multiple unit tests.
-  App.js       - A React App that defines the app's theme and its overall structure. 
-  index.js.    
+  App.js       - A React App component that defines the app's theme and its overall structure (routes are defined here).
+  index.js.    - Index file which creates the root element. The App component is rendered inside this root. 
+                 Some global styles are also defined here.
 ```
 
 # Server
