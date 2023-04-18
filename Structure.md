@@ -2,7 +2,7 @@
 
 ```
 General note: 
-The set up for the client was done with Create React App. The high level structure comes from the set up
+Set up for client was done with Create React App. The high level structure comes from the set up
 and in order for the build process to succeed public/index.html and src/index.js must exist with these filenames.
 
 
