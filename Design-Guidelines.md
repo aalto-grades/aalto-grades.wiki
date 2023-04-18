@@ -3,20 +3,25 @@
 
 ## General Color Palette
 
-| Color name      | Hex Value |
-|-----------------|-----------|
-| Black           | #000000   |
-| Primary         | #3D5AFE   |
-| Primary-light   | #EFF3FB   |
-| Primary-dark    | #0031CA   |
-| Secondary       | #96CF99   |
-| Secondary-light | #F1F8F0   |
-| Secondary-dark  | #519657   |
-| Info            | #FF8F00   |
-| Info-light      | #FFC046   |
-| Info-dark       | #C56000   |
-| Hover           | #EAEAEA   |
-| Hover 2         | #6E6E6E   |
+| Color name         | Hex Value |
+|--------------------|-----------|
+| Black              | #000000   |
+| Primary            | #3D5AFE   |
+| Primary-light      | #EFF3FB   |
+| Primary-dark       | #0031CA   |
+| Primary-contrast   | #FFF      |
+| Secondary          | #96CF99   |
+| Secondary-light    | #F1F8F0   |
+| Secondary-dark     | #519657   |
+| Secondary-contrast | #000      |
+| Info               | #FF8F00   |
+| Info-light         | #FFC046   |
+| Info-dark          | #C56000   |
+| Info-contrast      | #000      |
+| Hover 1            | #EAEAEA   |
+| Hover 2            | #F4F4F4   |
+| Hover 3            | #6E6E6E   |
+| Info-grey          | #545454   |
 
 ## Font Styles
 
