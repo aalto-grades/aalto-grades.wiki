@@ -5,6 +5,7 @@ and server both have their own ESLint configuration, and they may slightly
 differ, but major common points are:
 - Use `camelCase` for function and variable definitions
 - Use `PascalCase` for type definitions
+- Use `kebab-case` for directory names
 - Use 2 spaces for indentation
 - Use single quotes for strings
 - Always include semicolons
@@ -26,17 +27,13 @@ $ npm run lint:fix
 
 Use `PascalCase` for views and other React components, for example CourseView.
 
-Use `camelCase` for functions and variables, for example `currentInstance` and `getInstances`.
-
-Export only one React component per file and name the files that export React components with the same name as the component. For example, `CourseView.js` has the line `export default CourseView;` at the end. Most of the time only one React component is created per file but additional smaller React components can be created per file that are used by the final React component that is exported by that file.
-
-For naming directories, use hyphens to separate the words. For example, course-view and mock-data.
+Export only one React component per file and name the files that export React components with the same name as the component. For example, `CourseView.tsx` has the line `export default CourseView;` at the end. Most of the time only one React component is created per file but additional smaller React components can be created per file that are used by the final React component that is exported by that file.
 
 Name the directories under components according to the view that uses the components under this directory. For example, `CourseView.js` uses components under the directory `components/course-view`. However, following this guideline isn't that important when components are used by different views. Then the directory should be named as something that fits the components it contains. For example, a directory called typography exports a component `LightLabelBoldValue` that is used by multiple views.
 
 ### Import order
 
-```
+```tsx
 import from 'react';
 import from 'react-dom';
 import from 'react-router-dom';
@@ -58,21 +55,26 @@ Use a space before starting descriptive comments, and inside JavaScript curly br
 
 Examples for spaces: 
 
-`{ /* Add nested routes when needed */ }`
-
-`// TODO: update actual instance/save basic information`
+```tsx
+{ /* Add nested routes when needed */ }
+```
+```tsx
+// TODO: update actual instance/save basic information`
+```
 
 If code is commented out, spaces aren’t needed.
 
 Examples for no spaces:
-```
+```tsx
 /*const teachersData = {
   fieldId: 'teachers',
   fieldLabel: 'Responsibe Teachers',
   fieldHelperText: 'Give the emails of the responsible teachers of the new course.'
 };*/
 ```
-`//<TextFieldBox fieldData={teachersData} setFunction={setTeacher}/>`
+```tsx
+//<TextFieldBox fieldData={teachersData} setFunction={setTeacher}/>
+```
 
 ### Other notes
 
