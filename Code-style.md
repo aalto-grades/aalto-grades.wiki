@@ -88,7 +88,7 @@ For example, here spaces are used when commenting JavaScript inside a component,
 }
 ```
 
-Divide lines into multiple ones if a line is too long. A linter for this hasn't been applied because it made the lines too short.
+Try to keep lines below 80 characters, but never go above 160 (enforced by ESLint).
 
 ## Server
 
