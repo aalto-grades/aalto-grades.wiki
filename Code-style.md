@@ -9,6 +9,7 @@ differ, but major common points are:
 - Use 2 spaces for indentation
 - Use single quotes for strings
 - Always include semicolons
+- Try to keep lines below 80 characters, never go above 100
 
 For both the client and server, to run the linter, use the following command in
 the respective subdirectory:
@@ -90,11 +91,7 @@ For example, here spaces are used when commenting JavaScript inside a component,
 }
 ```
 
-Try to keep lines below 80 characters, but never go above 160 (enforced by ESLint).
-
 ## Server
-
-80 characters is a soft limit for line length, 100 is a hard limit. Try to keep lines below 80 characters, never go above 100 (enforced by ESLint).
 
 Define all named functions using the `function` keyword, define all anonymous functions as arrow functions.
 
