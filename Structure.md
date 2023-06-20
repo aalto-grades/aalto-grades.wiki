@@ -6,7 +6,7 @@ General note: setup for client was done with Create React App. The high level st
   - `index.html`  - The main html document, works as a basis for the app.
   - Pictures & their license files
 - `src`
-  - `components`  - Views and React components that are used by different views. Most of the components are under a folder that corresponds to the view that uses these components. For example the view CourseView.js uses the components from components/course-view.
+  - `components`  - Views and React components that are used by different views. Most of the components are under a folder that corresponds to the view that uses these components. For example the view `CourseView.tsx` uses the components from `components/course-view`.
   - `context`     - Local context to keep things in storage over multiple views.
   - `hooks`       - Custom hooks.
   - `mock-data`   - Mock data that is temporarily used/has been used to mock the data coming from the server.
