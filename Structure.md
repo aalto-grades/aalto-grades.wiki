@@ -1,6 +1,6 @@
-# Client
+## Client
 
-General note: setup for client was done with Create React App. The high level structure comes from the setup and in order for the build process to succeed `public/index.html` and `src/index.tsx` must exist with these filenames.
+Setup for the client was done with Create React App. The high level structure comes from the setup and in order for the build process to succeed, `public/index.html` and `src/index.tsx` must exist with these filenames.
 
 - `public`
   - `index.html`  - The main html document, works as a basis for the app.
@@ -16,7 +16,7 @@ General note: setup for client was done with Create React App. The high level st
   - `App.tsx `    - A React App component that defines the app's theme and its overall structure (routes are defined here).
   - `index.tsx`   - Index file which creates the root element. The App component is rendered inside this root. Some global styles are also defined here.
 
-# Server
+## Server
 
 - `src`
   - `configs`      - Environment variables, constants, and other configuration variables.
