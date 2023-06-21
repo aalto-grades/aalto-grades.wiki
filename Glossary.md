@@ -1,0 +1,15 @@
+### Assessment model
+
+A model for producing the final grade of a particular course consisting of a tree of attainments. A single course may have multiple assessment models.
+
+### Attainment
+
+A task completable by a student during a course which can be graded. Includes both gradable tasks which impact the final grade of a course, as well as the final course completion itself. Attainments are stored in a tree structure with the root of the tree being full course completion. Other attainments may include, for example, an exam, a project, a set of exercises, or more specific tasks such as exercise 1 and exercise 2 of an exam.
+
+# Avoid
+
+The following terms should not be used.
+
+### Student ID
+
+This term is ambiguous because it can reasonably be interpreted as either the Aalto student number or the primary key ID of a user who happens to be a student in some context. When referring to the former, use the term "student number," when referring to the latter, use "user ID."
