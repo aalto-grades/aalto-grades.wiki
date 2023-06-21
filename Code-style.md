@@ -1,8 +1,4 @@
-# Code style
-
-Code style is primarily enforced by [ESLint](https://eslint.org/). The client
-and server both have their own ESLint configuration, and they may slightly
-differ, but major common points are:
+Code style is primarily enforced by [ESLint](https://eslint.org/). The client and server both have their own ESLint configuration, and they may slightly differ, but major common points are:
 - Use `camelCase` for function and variable definitions
 - Use `PascalCase` for type definitions
 - Use `kebab-case` for directory names
@@ -16,8 +12,7 @@ the respective subdirectory:
 ```
 $ npm run lint
 ```
-If the linter isn't satisfied, you may need to manually edit the code to fix
-the issues, but you can get the linter to automatically fix some of them with:
+If the linter isn't satisfied, you may need to manually edit the code to fix the issues, but you can get the linter to automatically fix some of them with:
 ```
 $ npm run lint:fix
 ```
