@@ -1,6 +1,3 @@
-
-# Design Guidelines
-
 ## General Color Palette
 
 | Color name         | Hex Value |
@@ -49,7 +46,7 @@ Graphics
 
 Pop-up windows 
 - Pop-up windows and dialogue boxes should have a default action and it should be the most forgiving option.
-- Pop-up windows should always be placed on top of the content of a page in such way that a screen reader will recognise and automatically focus on it.
+- Pop-up windows should always be placed on top of the content of a page in such way that a screen reader will recognize and automatically focus on it.
 
 Links 
 - The use of links should be avoided. If links are required, they need to be underlined and the link text alone must convey the purpose and function of the link.
@@ -75,4 +72,4 @@ Error prevention
 
 Visibility of system status 
 - Progress indicators should be included for actions that take a long time to complete.
-- Popups or messages should be used for indicating sucessful and failed actions.
+- Popups or messages should be used for indicating successful and failed actions.
