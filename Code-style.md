@@ -6,6 +6,8 @@ Code style is primarily enforced by [ESLint](https://eslint.org/). The client an
 - Use single quotes for strings
 - Always include semicolons
 - Try to keep lines below 80 characters, never go above 100
+- Use the `function` keyword for named functions 
+- Use arrow function expressions for anonymous functions
 
 For both the client and server, to run the linter, use the following command in
 the respective subdirectory:
@@ -25,7 +27,7 @@ Use `PascalCase` for views and other React components, for example CourseView.
 
 Export only one React component per file and name the files that export React components with the same name as the component. For example, `CourseView.tsx` has the line `export default CourseView;` at the end. Most of the time only one React component is created per file but additional smaller React components can be created per file that are used by the final React component that is exported by that file.
 
-Name the directories under components according to the view that uses the components under this directory. For example, `CourseView.js` uses components under the directory `components/course-view`. However, following this guideline isn't that important when components are used by different views. Then the directory should be named as something that fits the components it contains. For example, a directory called typography exports a component `LightLabelBoldValue` that is used by multiple views.
+Name the directories under components according to the view that uses the components under this directory. For example, `CourseView.tsx` uses components under the directory `components/course-view`. However, following this guideline isn't that important when components are used by different views. Then the directory should be named as something that fits the components it contains. For example, a directory called typography exports a component `LightLabelBoldValue` that is used by multiple views.
 
 ### Import order
 
@@ -87,8 +89,6 @@ For example, here spaces are used when commenting JavaScript inside a component,
 ```
 
 ## Server
-
-Define all named functions using the `function` keyword, define all anonymous functions as arrow functions.
 
 ### Naming
 
