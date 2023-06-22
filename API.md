@@ -21,3 +21,7 @@ Failure:
   ]
 }
 ```
+
+## Types
+
+API endpoints should return data in a defined interface format. Prefer using the same interface for both `GET` requests in returned data and `POST` requests in sent data.
