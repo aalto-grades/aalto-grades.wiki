@@ -14,6 +14,10 @@ A function for calculating the grade of an attainment based on the grades of its
 
 The following terms should not be used.
 
+### Responsible teacher
+
+Use the term "teacher in charge" instead.
+
 ### Student ID
 
 This term is ambiguous because it can reasonably be interpreted as either the Aalto student number or the primary key ID of a user who happens to be a student in some context. When referring to the former, use the term "student number," when referring to the latter, use "user ID."
