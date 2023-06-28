@@ -6,6 +6,10 @@ A model for producing the final grade of a particular course consisting of a tre
 
 A task completable by a student during a course which can be graded. Includes both gradable tasks which impact the final grade of a course, as well as the final course completion itself. Attainments are stored in a tree structure with the root of the tree being full course completion. Other attainments may include, for example, an exam, a project, a set of exercises, or more specific tasks such as exercise 1 and exercise 2 of an exam.
 
+### Formula
+
+A function for calculating the grade of an attainment based on the grades of its subattainments. Aside from leaf attainments, attainments at any level may (and must) have formulas associated with them, not just the final grade.
+
 # Avoid
 
 The following terms should not be used.
