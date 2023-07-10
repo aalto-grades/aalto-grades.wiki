@@ -8,6 +8,7 @@ Code style is primarily enforced by [ESLint](https://eslint.org/). The client an
 - Try to keep lines below 80 characters, never go above 100
 - Use the `function` keyword for named functions 
 - Use arrow function expressions for anonymous functions
+- Prefer `null` over the `undefined` keyword
 
 For both the client and server, to run the linter, use the following command in
 the respective subdirectory:
