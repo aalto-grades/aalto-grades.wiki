@@ -34,22 +34,23 @@ Name the directories under components according to the view that uses the compon
 
 ```tsx
 // External libraries and common
+import from 'aalto-grades-common';
+import from '@mui/material';
 import from 'react';
 import from 'react-dom';
 import from 'react-router-dom';
-import from 'prop-types';
 import '@testing-library/jest-dom/extend-expect';
 import from '@testing-library';
-import from '@mui/material';
 import from 'styled-components';
-import from 'aalto-grades-common'
+
+// Own components
+import from '/components';
 
 // Other imports
-import from '/components';
-import from '/services';
 import from '/context';
 import from '/hooks';
 import from '/mock-data';
+import from '/services';
 import from '/types';
 ```
 
