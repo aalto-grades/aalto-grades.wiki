@@ -10,7 +10,7 @@ Setup for the client was done with Create React App. The high level structure co
   - `components`      - Views and components. Most of the components are in a directory corresponding to the view which uses the component. For example, the components in `components/course-view` are used by the view `CourseView.tsx`.
   - `context`         - Local context to store data over multiple views.
   - `hooks`           - Custom hooks.
-  - `hooks/api`       - Wrappers for React Query hooks to make requests to the backend.
+    - `api`           - Wrappers for React Query hooks to make requests to the backend.
   - `services`        - Services used by different views. For example, sorting and text formatting services.
   - `tests`           - Unit tests for different views. Each view has its own test file with multiple unit tests.
     - `mock-data`     - Data used for unit tests.
