@@ -5,7 +5,7 @@ Setup for the client was done with Create React App. The high level structure co
 - `public`
   - `index.html`      - The main HTML document, works as a basis for the app.
   - `javascript.html` - Base for JavaScript License Web Labels, the license list is automatically generated when building for production
-  - Pictures & their license files
+  - Images & their license files
 - `src`
   - `components`      - Views and components. Most of the components are in a directory corresponding to the view which uses the component. For example, the components in `components/course-view` are used by the view `CourseView.tsx`.
   - `context`         - Local context to store data over multiple views.
