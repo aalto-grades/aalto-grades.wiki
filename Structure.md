@@ -3,18 +3,20 @@
 Setup for the client was done with Create React App. The high level structure comes from the setup and in order for the build process to succeed, `public/index.html` and `src/index.tsx` must exist with these filenames.
 
 - `public`
-  - `index.html`  - The main html document, works as a basis for the app.
+  - `index.html`      - The main HTML document, works as a basis for the app.
+  - `javascript.html` - Base for JavaScript License Web Labels, the license list is automatically generated when building for production
   - Pictures & their license files
 - `src`
-  - `components`  - Views and React components that are used by different views. Most of the components are under a folder that corresponds to the view that uses these components. For example the view `CourseView.tsx` uses the components from `components/course-view`.
-  - `context`     - Local context to keep things in storage over multiple views.
-  - `hooks`       - Custom hooks.
-  - `mock-data`   - Mock data that is temporarily used/has been used to mock the data coming from the server.
-  - `services`    - Services used by different views. For example, sorting and text formatting services, and services to get, post, put and delete data.
-  - `tests`       - Unit tests for different views. Each view has its own test file with multiple unit tests.
-    - `mock-data` - Data used for unit tests.
-  - `App.tsx `    - A React App component that defines the app's theme and its overall structure (routes are defined here).
-  - `index.tsx`   - Index file which creates the root element. The App component is rendered inside this root. Some global styles are also defined here.
+  - `components`      - Views and components. Most of the components are in a directory corresponding to the view which uses the component. For example, the components in `components/course-view` are used by the view `CourseView.tsx`.
+  - `context`         - Local context to store data over multiple views.
+  - `hooks`           - Custom hooks.
+  - `hooks/api`       - Wrappers for React Query hooks to make requests to the backend.
+  - `services`        - Services used by different views. For example, sorting and text formatting services.
+  - `tests`           - Unit tests for different views. Each view has its own test file with multiple unit tests.
+    - `mock-data`     - Data used for unit tests.
+  - `utils`           - Small utility functions.
+  - `App.tsx `        - A React App component which defines the app's theme and its overall structure (routes are defined here).
+  - `index.tsx`       - Index file which creates the root element. The App component is rendered inside this root. Some global styles are also defined here.
 
 ## Server
 
@@ -26,6 +28,7 @@ Setup for the client was done with Create React App. The high level structure co
     - `migrations` - Migrations for transitioning database from one state to another and keeping track of these changes.
     - `models`     - Model definitions for Sequelize and for querying the database.
     - `seeders`    - Seeder functions for populating and deleting data from the database.
+  - `formulas`     - Grade calculation functions.
   - `middleware`   - Express middleware other than controllers, for example error handling and authorization.
   - `routes`       - Declaratively defines routes using Express routers without any logic.
   - `types`        - Generally applicable exported types and Yup validation schema objects.
