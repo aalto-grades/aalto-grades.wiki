@@ -20,7 +20,7 @@ For technical reasons there is no distinction between the concept of grades and 
 
 ### Responsible teacher
 
-Use the term "teacher in charge" instead.
+As in "vastuuopettaja." Use the term "teacher in charge" instead.
 
 ### Student ID
 
