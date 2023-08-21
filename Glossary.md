@@ -14,6 +14,10 @@ A function for calculating the grade of an attainment based on the grades of its
 
 The following terms should not be used.
 
+### Points
+
+For technical reasons there is no distinction between the concept of grades and the concept of points in Aalto Grades. Therefore, the term "point" should be avoided in favor of the more generic term "grade."
+
 ### Responsible teacher
 
 Use the term "teacher in charge" instead.
