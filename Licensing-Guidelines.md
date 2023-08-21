@@ -6,9 +6,7 @@ headers and check for compliance.
 
 By default, if a file was created by you, it should be marked with the
 copyright holder "The Aalto Grades Developers," carrying the
-[Expat (MIT) License](https://directory.fsf.org/wiki/License:Expat). This can
-be done automatically with the `reuse-annotate.sh` script at the root of the
-repository.
+[Expat (MIT) License](https://directory.fsf.org/wiki/License:Expat).
 
 If you copy a file from elsewhere, please ensure that the file is licensed
 under an appropriate [free software](https://www.gnu.org/licenses/license-list.html#SoftwareLicenses)
