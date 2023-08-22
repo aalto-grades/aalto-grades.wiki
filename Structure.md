@@ -1,18 +1,18 @@
 ## Client
 
-Setup for the client was done with Create React App. The high level structure comes from the setup and in order for the build process to succeed, `public/index.html` and `src/index.tsx` must exist with these filenames.
+Setup for the client was done with [Create React App](https://create-react-app.dev/). The high level structure comes from the setup and in order for the build process to succeed, `public/index.html` and `src/index.tsx` must exist with these filenames.
 
 - `public`
   - `index.html`      - The main HTML document, works as a basis for the app.
-  - `javascript.html` - Base for JavaScript License Web Labels, the license list is automatically generated when building for production
-  - Images & their license files
+  - `javascript.html` - Document for the JavaScript License Web Labels table and other license information. The license list is automatically generated when building for production.
+  - Images & their license files.
 - `src`
   - `components`      - Views and components. Most of the components are in a directory corresponding to the view which uses the component. For example, the components in `components/course-view` are used by the view `CourseView.tsx`.
   - `context`         - Local context to store data over multiple views.
   - `hooks`           - Custom hooks.
     - `api`           - Wrappers for React Query hooks to make requests to the backend.
   - `services`        - Services used by different views. For example, sorting and text formatting services.
-  - `tests`           - Unit tests for different views. Each view has its own test file with multiple unit tests.
+  - `tests`           - Unit tests for different views. Each view has its own test file with multiple tests.
     - `mock-data`     - Data used for unit tests.
   - `utils`           - Small utility functions.
   - `App.tsx `        - A React App component which defines the app's theme and its overall structure (routes are defined here).
