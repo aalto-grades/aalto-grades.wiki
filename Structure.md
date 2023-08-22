@@ -14,7 +14,7 @@ Setup for the client was done with [Create React App](https://create-react-app.d
   - `tests`           - Unit tests for different views. Each view has its own test file with multiple tests.
     - `mock-data`     - Data used for unit tests.
   - `utils`           - Small utility functions.
-  - `App.tsx `        - A React App component which defines the app's theme and its overall structure (routes are defined here).
+  - `App.tsx`         - A React App component which defines the app's theme and its overall structure (routes are defined here).
   - `index.tsx`       - Index file which creates the root element. The App component is rendered inside this root. Some global styles are also defined here.
 
 ## Server
