@@ -4,7 +4,7 @@ In order to run the linter, you must first install dependencies for the common c
 ```
 $ npm ci
 ```
-Then do the same in the subdirectory of the part of the system you want to run the linter in. Finally to run the linter, use the following command:
+Then do the same in the subdirectory of the part of the system you want to run the linter in. Finally, to run the linter, use the following command:
 ```
 $ npm run lint
 ```
