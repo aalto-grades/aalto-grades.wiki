@@ -11,7 +11,6 @@ Setup for the client was done with [Create React App](https://create-react-app.d
   - `context`         - Local context to store data over multiple views.
   - `hooks`           - Custom hooks.
     - `api`           - Wrappers for React Query hooks to make requests to the backend.
-  - `services`        - Services used by different views. For example, sorting and text formatting services.
   - `tests`           - Unit tests for different views. Each view has its own test file with multiple tests.
     - `mock-data`     - Data used for unit tests.
   - `utils`           - Small utility functions.
