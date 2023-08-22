@@ -1,6 +1,10 @@
 ## Migrations
 
-Migrations to keep track of changes to the database. With migrations you can transfer existing database into another state and vice versa. Those state transitions are saved in migration files, which describe how to get to the new state and how to revert the changes in order to get back to the old state.
+Migrations utilize the [Sequelize Command Line Interface](https://github.com/sequelize/cli). The database which the CLI will connect is defined in `server/src/configs/database.ts`, more information about the options of the CLI can be found [here](https://github.com/sequelize/cli/blob/main/docs/README.md). For more detailed information about migrations themselves, see the [Sequelize documentation](https://sequelize.org/docs/v6/other-topics/migrations/).
+
+Migration, seeder, config and model paths are defined in `server/.sequelizerc`.
+
+### Running migrations
 
 Run database migrations all the way to latest one:
 ```
@@ -17,11 +21,9 @@ Run all migrations down:
 $ npm run migration:down:all
 ```
 
-Migrations utilize the Sequelize [Command Line Interface](https://github.com/sequelize/cli). The database which CLI will connect is defined in `/src/configs/database.ts`, more information on options [here](https://github.com/sequelize/cli/blob/main/docs/README.md). Detailed information about migrations in the Sequelize [documentation](https://sequelize.org/docs/v6/other-topics/migrations/).
+### Creating migrations
 
-Migration, seeder, config and model paths are defined in `.sequelizerc`.
-
-Migration files are placed in `/src/database/migrations`. Migration files are named with ascending numbering and name describing the actions migration does to the database state. For an example:
+Migration files are placed in `server/src/database/migrations`. Migration files are named with ascending numbering and name describing the actions the migration does to the database state. For example:
 ```
 00001-initial-migration.ts
 00002-add-indexes.ts
@@ -73,20 +75,22 @@ export default {
 
 ## Seeds
 
-To manage data migrations to the database, you can use seeders. Seed files include the data you want populate the database with (sample or test data).
+Seeders are used to manage data migrations to the database. Seed files include the mock and test data the database will be populated with.
 
-Seeder files are placed in `/src/database/seeders`. Seeder files are named with ascending numbering and name describing the actions seeder does to the database state. For an example:
+Seeder files are placed in `server/src/database/seeders`. Seeder files are named with ascending numbering and name describing the actions seeder does to the database state. For example:
 ```
 001-load-test-data.ts
 002-add-more-data-points.ts
 ```
+
+### Running seeds
 
 Run seeder files all the way to latest one:
 ```
 $ npm run seed:up
 ```
 
-Run one seeder file down (delete the populated data from database for that seeder):
+Run one seeder file down (delete the populated data from the database):
 ```
 $ npm run seed:down
 ```
