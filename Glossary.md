@@ -1,6 +1,6 @@
 ### Assessment model
 
-A model for producing the final grade of a particular course consisting of a tree of attainments. A single course may have multiple assessment models.
+A model for producing the final grade of a particular course consisting of a tree of attainments with specific formulas. A single course may have multiple assessment models.
 
 ### Attainment
 
