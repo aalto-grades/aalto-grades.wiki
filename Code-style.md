@@ -1,17 +1,10 @@
-Code style is primarily enforced by [ESLint](https://eslint.org/). The client and server both have their own ESLint configuration, and they may slightly differ, but major common points are:
-- Use `camelCase` for function and variable definitions
-- Use `PascalCase` for type definitions
-- Use `kebab-case` for directory names
-- Use 2 spaces for indentation
-- Use single quotes for strings
-- Always include semicolons
-- Try to keep lines below 80 characters, never go above 100
-- Use the `function` keyword for named functions 
-- Use arrow function expressions for anonymous functions
-- Prefer `null` over the `undefined` keyword
+Code style is primarily enforced by [ESLint](https://eslint.org/). The client and server use a common shared ESLint configuration located at the root of the repository, but in addition they also have their own configurations which may extend or change the shared configuration in small ways.
 
-For both the client and server, to run the linter, use the following command in
-the respective subdirectory:
+In order to run the linter, you must first install dependencies for the common configuration at the root of the repository with:
+```
+$ npm ci
+```
+Then do the same in the subdirectory of the part of the system you want to run the linter in. Finally to run the linter, use the following command:
 ```
 $ npm run lint
 ```
@@ -20,62 +13,77 @@ If the linter isn't satisfied, you may need to manually edit the code to fix the
 $ npm run lint:fix
 ```
 
+Common style rules which are not enforced by ESLint include:
+- Use `camelCase` for function and variable definitions
+- Use `PascalCase` for type definitions
+- Use `kebab-case` for directory names
+- Try to keep lines below 80 characters, never go above 100
+- Use the `function` keyword for named functions 
+- Use arrow function expressions for anonymous functions
+- Prefer `null` over the `undefined` keyword
+
 ## Client
 
 ### Naming
 
-Use `PascalCase` for views and other React components, for example CourseView.
+Use `PascalCase` for views and other React components, for example, `CourseView`.
 
-Export only one React component per file and name the files that export React components with the same name as the component. For example, `CourseView.tsx` has the line `export default CourseView;` at the end. Most of the time only one React component is created per file but additional smaller React components can be created per file that are used by the final React component that is exported by that file.
+Export only one React component per file and use the same name for the file as the component. For example, `CourseView.tsx` exports the view `CourseView`. Most of the time only one component is created per file but additional smaller components used by the main exported component can be included in the same file.
 
-Name the directories under components according to the view that uses the components under this directory. For example, `CourseView.tsx` uses components under the directory `components/course-view`. However, following this guideline isn't that important when components are used by different views. Then the directory should be named as something that fits the components it contains. For example, a directory called typography exports a component `LightLabelBoldValue` that is used by multiple views.
+Name the subdirectories of components according to the view which uses the components. For example, the components in `components/course-view` are used by `CourseView`. However, this guideline isn't that important when components are used by multiple views. In that case the directory should be named something which describes all the components in it. For example, the directory `components/typography` includes a component `LightLabelBoldValue` which is used by multiple views.
 
 ### Import order
 
+Imports should be divided into up to three sections separated by an empty line between each section. The three sections and their ordering should be:
+
+1. Imports from external packages and the Aalto Grades common module.
+2. Internal components.
+3. Other imports.
+
+Within each section, imports should be ordered alphabetically according to the module being imported from. When importing multiple functions, types, or variables from a single module, order the individual imports alphabetically as well.
+
+For example:
+
 ```tsx
 // External libraries and common
-import from 'aalto-grades-common';
-import from '@mui/material';
-import from 'react';
-import from 'react-dom';
-import from 'react-router-dom';
-import '@testing-library/jest-dom/extend-expect';
-import from '@testing-library';
-import from 'styled-components';
+import {
+  AssessmentModelData, AttainmentData, CourseData, SystemRole, UserData
+} from 'aalto-grades-common/types';
+import { Box, Button, CircularProgress, Grow, Typography } from '@mui/material';
+import { JSX, useState, useEffect } from 'react';
+import { NavigateFunction, Params, useNavigate, useParams } from 'react-router-dom';
+import { UseQueryResult } from '@tanstack/react-query';
 
 // Own components
-import from '/components';
+import Attainments from './course-view/Attainments';
+import CreateAssessmentModelDialog from './course-view/CreateAssessmentModelDialog';
+import CourseDetails from './course-view/CourseDetails';
+import InstancesTable from './course-view/InstancesTable';
 
 // Other imports
-import from '/context';
-import from '/hooks';
-import from '/mock-data';
-import from '/services';
-import from '/types';
+import {
+  useGetAllAssessmentModels, useGetCourse, useGetRootAttainment
+} from '../hooks/useApi';
+import useAuth, { AuthContextType } from '../hooks/useAuth';
+import { State } from '../types';
 ```
 
 ### Commenting
 
-Use a space before starting descriptive comments, and inside JavaScript curly bracket comments.
-
-Examples for spaces: 
-
+Use a space before starting descriptive comments and inside JavaScript curly bracket comments. For example:
 ```tsx
 { /* Add nested routes when needed */ }
 ```
 ```tsx
-// TODO: update actual instance/save basic information`
+// TODO: This will not always be a number
 ```
 
-If code is commented out, spaces aren’t needed.
-
-Examples for no spaces:
+If code is commented out, spaces aren’t needed. For example:
 ```tsx
-/*const teachersData = {
-  fieldId: 'teachers',
-  fieldLabel: 'Responsibe Teachers',
-  fieldHelperText: 'Give the emails of the responsible teachers of the new course.'
-};*/
+/*function handleCloseFileDialog(): void {
+  setShowFileDialog(false);
+  props.refetch();
+}*/
 ```
 ```tsx
 //<TextFieldBox fieldData={teachersData} setFunction={setTeacher}/>
@@ -83,15 +91,23 @@ Examples for no spaces:
 
 ### Other notes
 
-Use spaces inside curly brackets except when properties for components are provided.
+Use spaces inside curly brackets except when setting values of component properties.
 
-For example, here spaces are used when commenting JavaScript inside a component, and calling a JavaScript function on click. However, spaces aren't used when a function is defined for `onClick` since this is a property of the component `Button`.
+For example, here spaces are used when commenting TypeScript inside a component. However, spaces aren't used when a function is defined for `onClick` since this is a property of the component `Button`.
 ``` 
-{ /* admins and teachers are shown the button for creating a new course */
-  auth.role == 'SYSADMIN' &&
-  <Button size='large' variant='contained' onClick={() => { navigate('/create-course'); }}>
-    Create New Course
-  </Button>
+{
+  /* admins and teachers are shown the button for creating a new course */
+  (auth.role == SystemRole.Admin) && (
+    <Button 
+      size='large'
+      variant='contained' 
+      onClick={() => {
+        navigate('/create-course');
+      }}
+    >
+      Create New Course
+    </Button>
+  )
 }
 ```
 
@@ -109,7 +125,7 @@ For functions which retrieve data internally, such as from the Aalto Grades data
 
 Imports should be divided into up to four sections separated by an empty line between each section. The four sections and their ordering should be:
 
-1. Imports from external packages.
+1. Imports from external packages and the Aalto Grades common module.
 2. Internal config constants.
 3. Internal Sequelize models.
 4. Other imports.
