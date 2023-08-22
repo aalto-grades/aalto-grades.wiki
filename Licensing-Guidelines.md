@@ -13,3 +13,9 @@ You can check that your changes are REUSE compliant using:
 ```
 $ reuse lint
 ```
+
+## LibreJS
+
+In addition, the client, as served to the users, should be [GNU LibreJS](https://www.gnu.org/software/librejs/index.html) compliant so that the LibreJS browser extension can automatically determine that the JavaScript code of Aalto Grades running in the browser is free software and permit it to run.
+
+The `client/public/javascript.html` document contains a base for the [JavaScript License Web Labels](https://www.gnu.org/licenses/javascript-labels.html) table used by LibreJS. The full list of licenses is automatically generated using the `client/set-web-labels.js` script, which is ran when building the client for production. The script also attempts to determine whether any dependencies carrying non-free licenses are in use. If any non-free dependencies are found, [they must be removed](https://www.gnu.org/philosophy/javascript-trap.html).
