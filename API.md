@@ -24,6 +24,4 @@ API endpoints should return data in a defined interface format. Prefer using the
 
 ## Documentation
 
-The API documentation is written in the OpenAPI specification and displayed using Swagger. When running the backend, the documentation will be available in `<backend-url>/api-docs`.
-
-For more information about OpenAPI, see: https://swagger.io/docs/specification/about
+The API documentation is written in the [OpenAPI](https://swagger.io/docs/specification/about) format and displayed using [Swagger](https://swagger.io/). When running the backend, the documentation will be available in `<backend-url>/api-docs`.
