@@ -12,6 +12,7 @@ If the linter isn't satisfied, you may need to manually edit the code to fix the
 ```
 $ npm run lint:fix
 ```
+> Linting tips for VSCode users
 
 Common style rules which are not enforced by ESLint include:
 - Use `camelCase` for function and variable definitions
@@ -34,8 +35,10 @@ Name the subdirectories of components according to the view which uses the compo
 
 ### Import order
 
-Imports should be divided into up to three sections separated by an empty line between each section. The three sections and their ordering should be:
+You should first import the side-effects statements like ```import 'module'``` if this doesn't hinder its functionality. This change is useful to linters for automatic grouping.
+Excluding side-effects imports should then be divided into up to three sections separated by an empty line between each section. The three sections and their ordering should be:
 
+0. Side Effect imports
 1. Imports from external packages and the Aalto Grades common module.
 2. Internal components.
 3. Other imports.
@@ -45,6 +48,9 @@ Within each section, imports should be ordered alphabetically according to the m
 For example:
 
 ```tsx
+// Side-Effects
+import '@jest-dom/globals'
+
 // External libraries and common
 import {
   AssessmentModelData, AttainmentData, CourseData, SystemRole, UserData
@@ -87,28 +93,6 @@ If code is commented out, spaces aren’t needed. For example:
 ```
 ```tsx
 //<TextFieldBox fieldData={teachersData} setFunction={setTeacher}/>
-```
-
-### Other notes
-
-Use spaces inside curly brackets except when setting values of component properties.
-
-For example, here spaces are used when commenting TypeScript inside a component. However, spaces aren't used when a function is defined for `onClick` since this is a property of the component `Button`.
-``` 
-{
-  /* admins and teachers are shown the button for creating a new course */
-  (auth.role == SystemRole.Admin) && (
-    <Button 
-      size='large'
-      variant='contained' 
-      onClick={() => {
-        navigate('/create-course');
-      }}
-    >
-      Create New Course
-    </Button>
-  )
-}
 ```
 
 ## Server
