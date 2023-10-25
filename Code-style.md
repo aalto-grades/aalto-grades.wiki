@@ -12,7 +12,7 @@ If the linter isn't satisfied, you may need to manually edit the code to fix the
 ```
 $ npm run lint:fix
 ```
-> For VSCode users linting&formatting is automatic if you install the ESlint extension and follow the instruction inside the .vscode/suggested.settings.json
+> For VSCode users linting&formatting is automatic if you install the ESlint extension and follow the instruction inside in the repo inside `.vscode/suggested.settings.json`
 
 Common style rules which are not enforced by ESLint include:
 - Use `camelCase` for function and variable definitions
