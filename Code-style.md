@@ -18,7 +18,6 @@ Common style rules which are not enforced by ESLint include:
 - Use `camelCase` for function and variable definitions
 - Use `PascalCase` for type definitions
 - Use `kebab-case` for directory names
-- Try to keep lines below 80 characters, never go above 100
 - Use the `function` keyword for named functions 
 - Use arrow function expressions for anonymous functions
 - Prefer `null` over the `undefined` keyword
