@@ -42,11 +42,11 @@ Setup for the client was done with [Vite](https://vitejs.dev/). The high level s
   - `util`         - Utility functions for tests
 
 ## common
-- types            - Shared types for Server and Client
-- util             - Shared functions for Server and Client 
+- `types`            - Shared types for Server and Client
+- `util`             - Shared functions for Server and Client 
 
 ## e2e-tests
-- tests            - Test cases
+- `tests`            - Test cases
 
 ## reverse-proxy
-- reverse-proxy.conf - Nginx configuration
+- `reverse-proxy.conf` - Nginx configuration
