@@ -1,6 +1,6 @@
 ## Client
 
-Setup for the client was done with [Create React App](https://create-react-app.dev/). The high level structure comes from the setup and in order for the build process to succeed, `public/index.html` and `src/index.tsx` must exist with these filenames.
+Setup for the client was done with [Vite](https://vitejs.dev/). The high level structure comes from the setup and in order for the build process to succeed, `public/index.html` and `src/index.tsx` must exist with these filenames.
 
 - `public`
   - `index.html`      - The main HTML document, works as a basis for the app.
@@ -13,6 +13,7 @@ Setup for the client was done with [Create React App](https://create-react-app.d
     - `api`           - Wrappers for React Query hooks to make requests to the backend.
   - `tests`           - Unit tests for different views. Each view has its own test file with multiple tests.
     - `mock-data`     - Data used for unit tests.
+  - `types`           - Client specific types
   - `utils`           - Small utility functions.
   - `App.tsx`         - A React App component which defines the app's theme and its overall structure (routes are defined here).
   - `index.tsx`       - Index file which creates the root element. The App component is rendered inside this root. Some global styles are also defined here.
@@ -31,3 +32,11 @@ Setup for the client was done with [Create React App](https://create-react-app.d
   - `middleware`   - Express middleware other than controllers, for example error handling and authorization.
   - `routes`       - Declaratively defines routes using Express routers without any logic.
   - `types`        - Generally applicable exported types and Yup validation schema objects.
+- `mock-data`      - Mock data for the database
+- `docs`           - Api definitions and other server related docs
+- `Dockerfiles`    - Dockerfiles for server app, production and development
+- `test`           - Server tests
+  - `controllers`  - Tests for controllers
+  - `functions`    - Tests for some functions
+  - `mock-data`    - Mock data used for tests
+  - `util`         - Utility functions for tests
