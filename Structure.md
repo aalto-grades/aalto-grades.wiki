@@ -40,3 +40,13 @@ Setup for the client was done with [Vite](https://vitejs.dev/). The high level s
   - `functions`    - Tests for some functions
   - `mock-data`    - Mock data used for tests
   - `util`         - Utility functions for tests
+
+## common
+- types            - Shared types for Server and Client
+- util             - Shared functions for Server and Client 
+
+## e2e-tests
+- tests            - Test cases
+
+## reverse-proxy
+- reverse-proxy.conf - Nginx configuration
