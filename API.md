@@ -3,9 +3,7 @@ API return values must be of the following forms.
 Success:
 
 ```ts
-{
-  data: // Endpoint specific data
-}
+// Endpoint specific data
 ```
 
 Failure:
@@ -20,7 +18,7 @@ Failure:
 
 ## Types
 
-API endpoints should return data in a defined interface format. Prefer using the same interface for both `GET` requests in returned data and `POST` requests in sent data.
+API endpoints should accept and return data in a format defined by a schema in the `common` folder. `POST` requests adding a single element should return the id of the element created and respond with `201 Created`.
 
 ## Documentation
 
