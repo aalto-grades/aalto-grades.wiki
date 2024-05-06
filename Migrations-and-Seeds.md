@@ -36,15 +36,14 @@ Use the example below as a template for creating new migrations. The `up` proper
 //
 // SPDX-License-Identifier: MIT
 
-import {DataTypes, QueryInterface, Transaction} from 'sequelize';
+import {DataTypes, QueryInterface} from 'sequelize';
 
 import logger from '../../configs/winston';
 
 export default {
   up: async (queryInterface: QueryInterface): Promise<void> => {
     // Use transactions if running multiple changes to the database in one migration.
-    const transaction: Transaction =
-      await queryInterface.sequelize.transaction();
+    const transaction = await queryInterface.sequelize.transaction();
     try {
       await queryInterface.addColumn(
         'table_name',
@@ -60,8 +59,7 @@ export default {
     }
   },
   down: async (queryInterface: QueryInterface): Promise<void> => {
-    const transaction: Transaction =
-      await queryInterface.sequelize.transaction();
+    const transaction = await queryInterface.sequelize.transaction();
     try {
       await queryInterface.removeColumn('table_name', 'column_name', {
         transaction,
