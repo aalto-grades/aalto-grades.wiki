@@ -20,6 +20,9 @@ Setup for the client was done with [Vite](https://vitejs.dev/). The high level s
 
 ## Server
 
+- `dockerfiles`    - Dockerfiles for server app, production and development
+- `docs`           - Api definitions and other server related docs
+- `mock-data`      - Mock data for the database
 - `src`
   - `configs`      - Environment variables, constants, and other configuration variables.
   - `controllers`  - Logic for routes.
@@ -28,21 +31,16 @@ Setup for the client was done with [Vite](https://vitejs.dev/). The high level s
     - `migrations` - Migrations for transitioning database from one state to another and keeping track of these changes.
     - `models`     - Model definitions for Sequelize and for querying the database.
     - `seeders`    - Seeder functions for populating and deleting data from the database.
-  - `formulas`     - Grade calculation functions.
   - `middleware`   - Express middleware other than controllers, for example error handling and authorization.
   - `routes`       - Declaratively defines routes using Express routers without any logic.
   - `types`        - Generally applicable exported types and Yup validation schema objects.
-- `mock-data`      - Mock data for the database
-- `docs`           - Api definitions and other server related docs
-- `Dockerfiles`    - Dockerfiles for server app, production and development
 - `test`           - Server tests
   - `controllers`  - Tests for controllers
   - `functions`    - Tests for some functions
-  - `mock-data`    - Mock data used for tests
   - `util`         - Utility functions for tests
 
 ## common
-- `types`            - Shared types for Server and Client
+- `types`            - Shared types and schemas for Server and Client
 - `util`             - Shared functions for Server and Client 
 
 ## e2e-tests
