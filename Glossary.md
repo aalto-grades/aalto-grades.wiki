@@ -1,18 +1,14 @@
 ### Assessment model
 
-A model for producing the final grade of a particular course consisting of a tree of attainments with specific formulas. A single course may have multiple assessment models.
+A model for producing the final grade of a particular course consisting of a graph that starts with the attainment nodes with some calculation nodes in between and ends in the final grade node. A single course may have multiple assessment models.
 
 ### Attainment
 
-A task completable by a student during a course which can be graded. Includes both gradable tasks which impact the final grade of a course, as well as the final course completion itself. Attainments are stored in a tree structure with the root of the tree being full course completion. Other attainments may include, for example, an exam, a project, a set of exercises, or more specific tasks such as exercise 1 and exercise 2 of an exam.
+A task completable by a student during a course which can be graded. Attainments have a `days valid` value from the date of grading.
 
 ### Course code
 
 A string identifier used for courses by Aalto University, e.g., CS-A1110. Not to be confused with "course ID," which refers to the integer primary key ID of a course in the Aalto Grades database.
-
-### Formula
-
-A function for calculating the grade of an attainment based on the grades of its subattainments. Aside from leaf attainments, attainments at any level may (and must) have formulas associated with them, not just the final grade.
 
 # Avoid
 
