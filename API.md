@@ -2,13 +2,13 @@ API return values must be of the following forms.
 
 Success:
 
-```json
+```jsonc
 // Endpoint specific data
 ```
 
 Failure:
 
-```json
+```jsonc
 {
   "errors": [
     // List of all error messages
