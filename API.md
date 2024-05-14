@@ -2,15 +2,15 @@ API return values must be of the following forms.
 
 Success:
 
-```ts
+```json
 // Endpoint specific data
 ```
 
 Failure:
 
-```ts
+```json
 {
-  errors: [
+  "errors": [
     // List of all error messages
   ]
 }
