@@ -7,16 +7,19 @@ Migration, seeder, config and model paths are defined in `server/.sequelizerc`.
 ### Running migrations
 
 Run database migrations all the way to latest one:
+
 ```
 $ npm run migration:up
 ```
 
 Run one migration down:
+
 ```
 $ npm run migration:down
 ```
 
 Run all migrations down:
+
 ```
 $ npm run migration:down:all
 ```
@@ -24,6 +27,7 @@ $ npm run migration:down:all
 ### Creating migrations
 
 Migration files are placed in `server/src/database/migrations`. Migration files are named with ascending numbering and name describing the actions the migration does to the database state. For example:
+
 ```
 00001-initial-migration.ts
 00002-add-indexes.ts
@@ -79,6 +83,7 @@ export default {
 Seeders are used to manage data migrations to the database. Seed files include the mock and test data the database will be populated with.
 
 Seeder files are placed in `server/src/database/seeders`. Seeder files are named with ascending numbering and name describing the actions seeder does to the database state. For example:
+
 ```
 001-load-test-data.ts
 002-add-more-data-points.ts
@@ -87,11 +92,13 @@ Seeder files are placed in `server/src/database/seeders`. Seeder files are named
 ### Running seeds
 
 Run seeder files all the way to latest one:
+
 ```
 $ npm run seed:up
 ```
 
 Run one seeder file down (delete the populated data from the database):
+
 ```
 $ npm run seed:down
 ```
