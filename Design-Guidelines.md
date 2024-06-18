@@ -1,3 +1,7 @@
+## Design
+
+- All text should be in sentence case.
+
 ## Usability and Accessibility
 
 Page organization
