@@ -18,7 +18,7 @@ Failure:
 
 ## Types
 
-API endpoints should accept and return data in a format defined by a schema in the `common` folder. `POST` requests adding a single element should return the id of the element created and respond with `201 Created`.
+API endpoints should accept and return data in a format defined by a schema in the `common` folder. `POST` requests adding a single element should return the ID of the element created and respond with `201 Created`.
 
 ## Documentation
 
