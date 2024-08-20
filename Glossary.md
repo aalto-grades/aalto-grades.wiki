@@ -4,7 +4,7 @@ A string identifier used for courses by Aalto University, e.g., CS-A1110. Not to
 
 ### Course part
 
-A component of a course, all of which must be completed in order for a student to pass the course.
+A component of a course, all of which must be completed in order for a student to pass the course. The grade of a course part will remain valid for a set amount of time, so not all course parts need to be completed during a single course instance.
 
 ### Course task
 
