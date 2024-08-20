@@ -4,10 +4,9 @@ Setup for the client was done with [Vite](https://vitejs.dev/). The high level s
 
 ```
 client/
-├── public                  Images & their license files.
-│   ├── index.html          The main HTML document, works as a basis for the app.
-│   └── javascript.html     Document for the JavaScript License Web Labels table and other license information.
-│                               The license list is automatically generated when building for production.
+├── public                  HTML files and other statically served data.
+│   ├── favicons            Favicons of various sizes.
+│   └── locales             Translation files of the frontend.
 └── src
     ├── components          Views and components. Most of the components are in a directory corresponding
     │                           to the view which uses the component.
@@ -19,6 +18,7 @@ client/
     ├── types               Client specific types.
     ├── utils               Small utility functions.
     ├── App.tsx             A React App component which defines the app's theme and its overall structure (routes are defined here).
+    ├── i18n.ts             Configures i18next to handle translations.
     └── index.tsx           Index file which creates the root element. The App component is rendered inside this root.
                                 Some global styles are also defined here.
 ```
