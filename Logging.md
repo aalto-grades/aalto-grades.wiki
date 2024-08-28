@@ -10,7 +10,7 @@ logs and another for database logs. Currently both of them output to the CLI.
 
 Logs are output to CLI by Winston, and Docker forwards the logs to syslog using TCP. Docker sends the messages to syslog port 601. So the server syslog configuration needs to have port 601 listening.
 
-For the actual Docker configuration, see the backend part of [Docker compose](/docker-compose-from-images.yaml)
+For the actual Docker configuration, see the backend part of [Docker Compose](/aalto-grades/aalto-grades/blob/dev/docker-compose-from-images.yaml).
 
 ### Application logs
 
