@@ -1,5 +1,3 @@
-## Logging
-
 The server handles logging using [Winston](https://github.com/winstonjs/winston)
 for handling and formatting logs and [Morgan](https://github.com/expressjs/morgan)
 for logging HTTP requests. There are two separate Winston loggers, one for HTTP
