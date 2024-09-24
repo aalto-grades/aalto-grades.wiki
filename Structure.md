@@ -13,8 +13,6 @@ client/
     ├── context             Local context to store data over multiple views.
     ├── hooks               Custom hooks.
     │   └── api             Wrappers for React Query hooks to make requests to the backend.
-    ├── tests               Unit tests for different views. Each view has its own test file with multiple tests.
-    │   └── mock-data       Data used for unit tests.
     ├── types               Client specific types.
     ├── utils               Small utility functions.
     ├── App.tsx             A React App component which defines the app's theme and its overall structure (routes are defined here).
@@ -27,23 +25,21 @@ client/
 
 ```
 server/
-├── dockerfiles             Dockerfiles for server app, production and development
-├── docs                    Api definitions and other server related docs
+├── docs                    Api documentation
 ├── mock-data               Mock data for the database
 ├── src
 │   ├── configs             Environment variables, constants, and other configuration variables.
 │   ├── controllers         Logic for routes.
-│   │   └── utils           Utility functions used by multiple controllers.
+│   │   └── utils           Utility functions used by controllers.
 │   ├── database            Sequelize and database definitions.
 │   │   ├── migrations      Migrations for transitioning database from one state to another and keeping track of these changes.
 │   │   ├── models          Model definitions for Sequelize and for querying the database.
 │   │   └── seeders         Seeder functions for populating and deleting data from the database.
 │   ├── middleware          Express middleware other than controllers, for example error handling and authorization.
 │   ├── routes              Declaratively defines routes using Express routers without any logic.
-│   └── types               Generally applicable exported types and Yup validation schema objects.
+│   └── types               Generally applicable exported types and zod validation schema objects.
 └── test                    Server tests
     ├── controllers         Tests for controllers
-    ├── functions           Tests for some functions
     └── util                Utility functions for tests
 ```
 
@@ -59,12 +55,5 @@ common/
 
 ```
 e2e-tests/
-└── tests       Test cases
-```
-
-## reverse-proxy
-
-```
-reverse-proxy/
-└── reverse-proxy.conf      Nginx configuration
+└── tests       Test cases and utility code
 ```
