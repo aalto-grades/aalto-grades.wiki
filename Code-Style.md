@@ -47,4 +47,4 @@ Use `SCREAMING_SNAKE_CASE` for constants.
 
 Use `camelCase` for TypeScript file names, for example `courseInstance.ts`.
 
-For functions which retrieve data internally, such as from the Aalto Grades database, use the verb `get`, for example `getCourse`. For functions which retrieve data from an external service, such as A+, use the verb `fetch`, for example `fetchAplusGrades`.
+For functions which retrieve data internally, such as from the Ossi database, use the verb `get`, for example `getCourse`. For functions which retrieve data from an external service, such as A+, use the verb `fetch`, for example `fetchAplusGrades`.
