@@ -20,6 +20,7 @@ While running, the application will log:
 - Server exceptions that are handled, defined in `middleware/controllers`
 - Some database logs including all database queries
 - All calls to A+
+- All calls to Sisu
 - All HTTP requests, in the format:
 
   ```
