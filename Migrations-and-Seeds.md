@@ -36,7 +36,7 @@ Migration files are placed in `server/src/database/migrations`. Migration files 
 Use the example below as a template for creating new migrations. The `up` property should run the new migration to the database, the `down` property should undo the changes `up` creates.
 
 ```ts
-// SPDX-FileCopyrightText: YYYY_REPLACE_WITH_CURRENT_YEAR The Aalto Grades Developers
+// SPDX-FileCopyrightText: YYYY_REPLACE_WITH_CURRENT_YEAR The Ossi Developers
 //
 // SPDX-License-Identifier: MIT
 
