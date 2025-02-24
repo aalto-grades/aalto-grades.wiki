@@ -1,6 +1,6 @@
 ### Course code
 
-A string identifier used for courses by Aalto University, e.g., CS-A1110. Not to be confused with "course ID," which refers to the integer primary key ID of a course in the Aalto Grades database.
+A string identifier used for courses by Aalto University, e.g., CS-A1110. Not to be confused with "course ID," which refers to the integer primary key ID of a course in the Ossi database.
 
 ### Course part
 
@@ -28,7 +28,7 @@ The following terms should not be used.
 
 ### Points
 
-For technical reasons there is no distinction between the concept of grades and the concept of points in Aalto Grades. Therefore, the term "point" should be avoided in favor of the more generic term "grade."
+For technical reasons there is no distinction between the concept of grades and the concept of points in Ossi. Therefore, the term "point" should be avoided in favor of the more generic term "grade."
 
 ### Responsible teacher
 
