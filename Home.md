@@ -1,12 +1,12 @@
-# Aalto Grades Wiki
+# Ossi Wiki
 
 ## License
 
-Unless stated otherwise, all pages and content of the Aalto Grades Wiki is licensed under the Expat (MIT) License. The full license text is available below.
+Unless stated otherwise, all pages and content of the Ossi Wiki is licensed under the Expat (MIT) License. The full license text is available below.
 
 ### Expat (MIT) License
 
-Copyright © 2022 The Aalto Grades Developers
+Copyright © 2022 The Ossi Developers
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
