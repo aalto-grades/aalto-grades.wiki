@@ -22,10 +22,10 @@ Finally, the results of the students can be fetched to Ossi. This is done by fet
 
 Ossi integrates with [Sisu](https://sisu.aalto.fi) to enable searching for and importing course information.
 
-This integration is implemented in Ossi server using the [Aalto API Gateway](https://3scale.apps.ocp4.aalto.fi/). The Sisu courses API documentation for Aalto users is available [here](https://3scale.apps.ocp4.aalto.fi/docs/swagger/open_courses_sisu). Using this service requires registering a separate account (different from an Aalto account) and generating an API key. This key must be assigned to the environment variable `AALTO_GRADES_SISU_API_TOKEN` on the server.
+This integration is implemented in Ossi server using the [Aalto API Gateway](https://3scale.apps.ocp4.aalto.fi/). The Sisu courses API documentation for Aalto users is available [here](https://3scale.apps.ocp4.aalto.fi/docs/swagger/open_courses_sisu). Using this service requires registering a separate account (different from an Aalto account) and generating an API key. This key must be assigned to the environment variable `SISU_API_TOKEN` on the server.
 
 The data formats of the endpoints used by Ossi, as far as they are relevant, are defined in the file [`common/types/sisu.ts`](https://github.com/aalto-grades/aalto-grades/blob/dev/common/types/sisu.ts). The Ossi backend returns the Sisu API successful response body without any modifications. Error responses are formatted to match the standard Ossi error response style.
 
 By default, Ossi connects to Aalto's production version of the Sisu courses API at `https://course.api.aalto.fi:443/api/sisu/v1`.
 
-For development purposes, if the environment variable `AALTO_GRADES_SISU_API_TOKEN` is not set (i.e., left as default), the server will always return the same mocked data to the client, regardless of the search keywords used.
+For development purposes, if the environment variable `SISU_API_TOKEN` is not set (i.e., left as default), the server will always return the same mocked data to the client, regardless of the search keywords used.
