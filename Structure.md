@@ -13,6 +13,7 @@ client/
     ├── context             Local context to store data over multiple views.
     ├── hooks               Custom hooks.
     │   └── api             Wrappers for React Query hooks to make requests to the backend.
+    ├── theme               Theme setup and global theme settings for Material UI.
     ├── types               Client specific types.
     ├── utils               Small utility functions.
     ├── App.tsx             A React App component which defines the app's theme and its overall structure (routes are defined here).
